@@ -73,7 +73,7 @@
     "tsconfig": "workspace:*",
     "unified": "^11.0.5",
     "vfile": "^6.0.3",
-    "webpack": "^5.97.1"
+    "webpack": "^5.104.1"
   },
   "peerDependencies": {
     "@fumadocs/mdx-remote": "^1.2.0",
